@@ -1,0 +1,10 @@
+package module;
+
+import java.util.List;
+
+public interface IMetier<T> {
+    void add(T o);          // Ajouter un objet
+    List<T> getAll();       // Retourner la liste
+    T findById(long id);    // Trouver par id
+    void delete(long id);   // Supprimer par id
+}
